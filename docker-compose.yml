@@ -6,7 +6,7 @@ services:
     container_name: app6-nodered
     restart: unless-stopped
     ports:
-      - "1880:1880"
+      - "127.0.0.1:1880:1880"
     volumes:
       - ./nodered-data:/data
     environment:
